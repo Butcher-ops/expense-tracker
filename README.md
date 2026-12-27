@@ -22,3 +22,6 @@ Functions, loops, dictionaries, reading and writing CSV files, and input validat
 - Monthly summary
 - Delete or edit an entry
 - A monthly budget warning
+
+## Author
+Made by Butcher-ops while learning Python and GitHub.
